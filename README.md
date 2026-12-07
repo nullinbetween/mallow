@@ -6,7 +6,7 @@
 |---|---|
 | **Hackathon** | All Things Agentic Hackathon (Google × Devpost) |
 | **Track** | The Taskmaster |
-| **Live app** | https://mallow-2pz3hehh7a-an.a.run.app |
+| **Live app** | Live demo is available on request. |
 | **Demo video** | https://youtu.be/Pru17N9C99k |
 | **Architecture** | [`docs/architecture.svg`](docs/architecture.svg) · [in words](docs/architecture.md) |
 
